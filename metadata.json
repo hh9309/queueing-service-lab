@@ -1,0 +1,6 @@
+{
+  "name": "随机服务与排队论实验室",
+  "description": "运筹学与随机服务排队论综合实验室，支持肯德尔模型推导、生灭过程状态沙盒、稳态绩效指标求解、小林公式校验、离散事件蒙特卡洛仿真、系统经济与容量优化、六大经典实战案例、Python/SimPy代码生成及AI智能诊断与报告导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
